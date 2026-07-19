@@ -1,0 +1,81 @@
+/* ==========================================================================
+   DIEGO AMARAL — PERSONAL TRAINER
+   Design tokens
+   Conceito: "Intensidade certa para cada fase" — a paleta âmbar não é
+   decoração, é a metáfora do projeto (calor / ignição / progressão).
+   ========================================================================== */
+
+:root {
+  /* ---- Cor: base carvão quente (não é preto puro — tem subtom marrom) ---- */
+  --color-bg: #14110d;
+  --color-bg-alt: #1b1610;
+  --color-surface: #221b13;
+  --color-surface-hover: #2a2117;
+  --color-border: #3a2f22;
+
+  /* ---- Cor: âmbar / ignição ---- */
+  --color-ember-low: #c9542c;   /* brasa baixa — usada em detalhes secundários */
+  --color-ember-mid: #ff8a3d;   /* âmbar principal — CTAs, destaques */
+  --color-ember-high: #ffb347;  /* chama alta — hover, foco, highlights */
+
+  /* ---- Texto ---- */
+  --color-text: #f5efe6;
+  --color-text-muted: #a89a87;
+  --color-text-faint: #6f6353;
+  --color-on-ember: #1a1006; /* texto sobre fundo âmbar */
+
+  /* ---- Estado ---- */
+  --color-focus: #ffb347;
+
+  /* ---- Tipografia ---- */
+  --font-display: 'Bebas Neue', 'Oswald', sans-serif;
+  --font-body: 'Work Sans', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --fs-hero: clamp(3rem, 8vw, 6.5rem);
+  --fs-h2: clamp(2rem, 4.5vw, 3.4rem);
+  --fs-h3: clamp(1.3rem, 2.4vw, 1.7rem);
+  --fs-body-lg: clamp(1.05rem, 1.4vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.8rem;
+
+  --lh-tight: 1.05;
+  --lh-heading: 1.15;
+  --lh-body: 1.65;
+
+  /* ---- Espaçamento ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  --container-w: 1180px;
+  --container-pad: clamp(1.25rem, 5vw, 3rem);
+
+  /* ---- Forma ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* ---- Sombra ---- */
+  --shadow-card: 0 20px 50px -20px rgba(0, 0, 0, 0.6);
+  --shadow-ember: 0 12px 32px -10px rgba(255, 138, 61, 0.45);
+
+  /* ---- Movimento ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 420ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
